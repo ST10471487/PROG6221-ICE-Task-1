@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MiniLibraryManagementSystem/MiniLibraryManagementSystem.csproj" Id="4a78d4de-e2be-4178-b00a-ed7f0ec66a6a" />
+  <Project Path="NumeratorDenominatorProgram/NumeratorDenominatorProgram.csproj" />
+  <Project Path="OOP_And_ExceptionHandling_Answers/OOP_And_ExceptionHandling_Answers.csproj" Id="ac0250e5-5814-4ddc-9263-686c179687d3" />
+</Solution>
